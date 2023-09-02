@@ -48,7 +48,7 @@ First Create a new VM from the VM tab in ESXI with the following specs:
 
 8GB Thin Provision Disk
 
-Mounted PFSense .iso file from datastore. 
+Mounted PFSense .iso file from datastore. (Don't forget this as I could not get the VM to boot, when mounting this later) 
 
 2) Install PFSense and use the default settings for the install
 
@@ -93,7 +93,7 @@ In this section we are installing our MGMT box, I used the default xubuntu for t
 
 Network adapter on the 350-Internal network
 
-Xubuntu ISO, mounted in the CD ROM
+Xubuntu ISO, mounted in the CD ROM (again don't forget)
 ```
 
 2) Boot up the machine, set username to "Super" hostname to "mgmt1", and Password to whatever you would like.
