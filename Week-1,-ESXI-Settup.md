@@ -26,7 +26,7 @@ Datastore 2 holds the ESXI install, and we have added a directory for holding ou
 
 6) Now we are configuring out Internal virtual network switch "350-Internal". 
 
-First enter the network tab, from the left side of the screen simaler to the datastore tab.
+First enter the network tab, from the left side of the screen just below the datastore tab.
 
 Next click the "vswitch" section on the top of the menu
 
@@ -37,4 +37,81 @@ Next go to the tool bar above, and select port-groups, select new port-group, an
 Now out ESXI environment is configured.
 
 ## PFSense Configuration
+
+First Create a new VM from the VM tab in ESXI with the following specs:
+
+2 network ports, one on ```VM-Network```, on on ```350-Internal``` network
+
+1 CPU
+
+2 GB of RAM
+
+8GB Thin Provision Disk
+
+Mounted PFSense .iso file from datastore. 
+
+2) Install PFSense and use the default settings for the install
+
+3) Once rebooted, access the CLI from the VM Console window and select 2 to configure IP's on the Interface
+
+4) wxc0 is out WAN network Interface, and should be configured with the following:
+```
+No DHCP
+
+IP: 192.168.7.75/24
+
+Upstream Gateway: 192.168.7.250
+
+No IPV6 Address
+
+Do Not revert web interface
+```
+5) For the LAN network select wxc1
+```
+IP: 10.0.7.2/24
+
+No Upstream gateway
+
+No IPV6
+
+No DHCP
+
+Do Not Revert Web Interface
+```
+
+## MGMT1 Install
+
+In this section we are installing our MGMT box, I used the default xubuntu for the task, as it is reliable, and easy to work with.
+
+1) Create a second VM with the following specs:
+```
+2 CPU Cores
+
+5GB of RAM
+
+30GB Thin provisioned Drive
+
+Network adapter on the 350-Internal network
+
+Xubuntu ISO, mounted in the CD ROM
+```
+
+2) Boot up the machine, set username to "Super" hostname to "mgmt1", and Password to whatever you would like.
+
+3) After install, reboot the machine and right click on the network status icon in the top right, and select "network settings"
+
+Configure the settings as follows:
+```
+STATIC:
+
+IP: 10.0.17.100
+
+Subnet: 255.255.255.0
+
+Gateway: 10.0.17.2
+
+DNS Server: 1.1.1.1
+```
+
+Finally Install Chrome remote desktop for easy access, by downloading the Google Chrome .deb file, and installing with ```sudo dpkg -i "File Name"```
 
