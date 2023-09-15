@@ -126,7 +126,7 @@ Here we will connect our domain, to the vCenter server, to allow Domain admins t
 
 2) Then select "Active Directory Domain" 
 
-![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/99e57103-8d3d-47a9-ad6f-e92fdd39ba96)
+![ima![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/65ba7513-99a9-43c9-9382-7d997a49eaba)
 
 3) Then click "join AD" and enter your domains information, including the credentials of a domain admin. once this in completed you must reboot vCenter
 
