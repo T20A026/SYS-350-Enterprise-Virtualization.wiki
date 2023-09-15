@@ -122,7 +122,7 @@ Here we will connect our domain, to the vCenter server, to allow Domain admins t
 
 1) First go to the menu at the top left again, and then click administration, then under "Single Sign On" select configuration
 
-![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/3ebc8454-d075-44fb-b93a-81fa391a5f85)
+![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/91c6c59c-f4f7-490a-9d14-5959ef7a59d2)
 
 2) Then select "Active Directory Domain" 
 
