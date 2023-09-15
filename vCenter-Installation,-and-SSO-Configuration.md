@@ -58,7 +58,7 @@ Now that the server has been provisioned we must complete setup.
 
 ![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/c80d9d99-a89a-4381-9d50-5651e0914934)
 
-4) Finally decline the CEIP settup, and make sure to uncheck the CEIP box;
+4) Finally decline the CEIP setup, and make sure to uncheck the CEIP box;
 
 ![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/630ae572-da5a-4552-aaca-f23d32c50e79)
 
