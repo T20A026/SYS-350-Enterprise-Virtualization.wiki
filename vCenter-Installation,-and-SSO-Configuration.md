@@ -90,9 +90,9 @@ Here we now have a completed vCenter install, and we are going to add our ESXI h
 
 6) Finally go to the assets tab, and apply the vCenter license.
 
-7) Now we are going to add out host. To do this first we must go to our menu in the top left, then right click the vCenter domain, the New data center, and name it. Here i used SYS359
+7) Now we are going to add out host. To do this first we must go to our menu in the top left, then right click the vCenter domain, the New data center, and name it. Here i used SYS350
 
-![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/e7635c5c-7e3f-4fb4-b38c-16b5afbb0922)
+![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/5d1823d8-3185-4f80-a351-0224b2cfc463)
 
 8) Once the data-center is created, now we will right click it and select "add Host"
 
