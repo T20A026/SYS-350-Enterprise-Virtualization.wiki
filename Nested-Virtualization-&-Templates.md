@@ -96,7 +96,7 @@ And make sure yo mount you bootable .iso file as a "Datastore ISO File" and sele
 
 1) Now that your VM has be created power it on, and follow standard install instructions, creating a user account to be used as a eployer account for you VM Templates. 
 
-2) Now once installed make sure that "open-vm-tools" and perl are installed on the VM or VCenter wont be able to apply costume settings when deploying the template. Once both packages are installed, **reboot* the system, and **then shut down** to a cold state.
+2) Now once installed make sure that "open-vm-tools" and perl are installed on the VM or VCenter wont be able to apply costume settings when deploying the template. Once both packages are installed, **reboot** the system, and **then shut down** to a cold state.
 
 3) Now right click on the VM and click "Template" and "Convert to Template"
 
