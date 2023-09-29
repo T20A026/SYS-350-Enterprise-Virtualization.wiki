@@ -44,7 +44,7 @@ Before installing vCenter you will need to have your vCenter .iso file, or disk 
 
 9) Click next, to review your settings, and then finish to install vCenter, and complete Stage 1. This will take some time
 
-## Stage 2, ESXI Configuration 
+### Stage 2, ESXI Configuration 
 
 Now that the server has been provisioned we must complete setup.
 
@@ -64,7 +64,7 @@ Now that the server has been provisioned we must complete setup.
 
 5) Finally Verify your settings, and hit finish, again this will take some time.
 
-## Step 3, Adding Licensing, and Hosts
+### Stage 3, Adding Licensing, and Hosts
 
 Here we now have a completed vCenter install, and we are going to add our ESXI host, and add our licensing information
 
