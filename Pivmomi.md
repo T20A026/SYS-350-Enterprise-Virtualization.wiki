@@ -22,6 +22,6 @@ Using the following script, linking to the "code" page of this repo, i was able 
 
 [Simple access script](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/blob/main/4-1_D3.py)
 
-## Reflection
+# Reflection
 
 This lab was a pretty easy setup. The initial deliverables where quite straight forward using simple content paths, the hardest part was querying the name of the VM's into a list that i could search, and then retrieving the guest IP address took even more time that I did not expect. 
