@@ -27,4 +27,3 @@ Then click Save to update the rule.
 To protect other networks, repeat these steps replacing the destination with each interface. 
 
 4) Finally make sure these rules are above the internet rule in order, as PFsense applies the rules to traffic in the order presented in the firewall rules tab. 
-
