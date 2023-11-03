@@ -4,7 +4,7 @@ This short guide will outline the usage of some simple commands for openstack/mi
 
 ## Services
 
-### To Check running services, and the user's, and IP's run:
+### To Check running services
 
 ```microstack.openstack catalog list```
 
@@ -14,7 +14,7 @@ This short guide will outline the usage of some simple commands for openstack/mi
 
 ***
 
-### To see a list of Microstack users, run:
+### List Microstack users
 
 ```microstack.openstack user list```
 
@@ -24,7 +24,7 @@ This short guide will outline the usage of some simple commands for openstack/mi
 
 ***
 
-### To see the available images for guest systems, run:
+### List available images
 
 ``microstack.openstack image list```
 
@@ -34,7 +34,7 @@ This short guide will outline the usage of some simple commands for openstack/mi
 
 ***
 
-### To see the networks available for guests:
+### List system netoworks
 
 ```microstack.openstack network list```
 
@@ -44,7 +44,7 @@ This short guide will outline the usage of some simple commands for openstack/mi
 
 ***
 
-### To see the list of Hypervisor Hosts
+### List Hypervisor hosts
 
 ```microstack.openstack hypervisor list```
 
