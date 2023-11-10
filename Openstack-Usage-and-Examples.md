@@ -116,4 +116,6 @@ This can also be managed through the flavors tab of the dashboard at Admin > Com
 
 Here you can and remove flavors from the system dashboard
 
+# Domain / identities
+
 
