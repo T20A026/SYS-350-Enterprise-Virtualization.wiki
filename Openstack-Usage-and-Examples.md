@@ -314,3 +314,105 @@ List Networks:
 
 ![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/e3b0b625-64c9-432e-bd5b-2a9bc5b3c7d6)
 
+To Create a Subnet:
+
+```openstack --insecure subnet create --network mynetwork --subnet-range 192.168.0.0/24 --allocation-pool start=192.168.0.101,end=192.168.0.200 --dns-nameserver 8.8.8.8 mysubnet```
+
+**Example:**
+
+![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/1d37fa70-4afb-4939-b7ac-b36f0a45a4ae)
+
+To list subnets:
+
+```openstack --insecure subnet list```
+
+**Example**
+
+![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/4e00b0a7-8a51-4fd7-a9e6-a2287883fe7e)
+
+To Create a router:
+
+```openstack --insecure router create myrouter```
+
+**Example**
+
+![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/8518c6fb-ef10-4f16-9557-d6d2bdd42b76)
+
+To list routers:
+
+```openstack --insecure router list```
+
+**Example**
+
+![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/fcbf31c8-5dc3-468d-9cb0-aaaf40ad1ba1)
+
+To configure external networks as a gateway for created networks:
+
+```openstack --insecure router set --external-gateway external-network myrouter```
+
+***
+
+### Floating Ip's
+
+To create a new floating ip
+
+```openstack --insecure floating ip create external```
+
+**Example**
+
+![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/07b583d3-c84c-4e63-b976-23c24d6e5b33)
+
+To list floating Ip's
+
+```openstack --insecure floating ip list```
+
+**Example**
+
+![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/76e3301a-756a-4769-9061-cc4736e2f42f)
+
+
+***
+
+### Security Groups
+
+To create a security group:
+
+```openstack security group create name```
+
+**Example:**
+
+![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/3c23bad8-a7ee-4634-819e-5bc04a0a675e)
+
+
+To list security groups
+
+```openstack --insecure security group list```
+
+**Example**
+
+![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/7d6794c8-6f70-4cc0-b785-eddc443d068c)
+
+To Create a security group rule
+
+```openstack security group rule create --remote-ip 0.0.0.0/0 --dst-port 22:22 --protocol tcp --ingress mysecuritygroup```
+
+**Example**
+
+![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/ed116352-96f9-42b4-b4ae-be8f97fd4199)
+
+To list security group:
+
+```openstack --insecure group rule list name```
+
+**Example**
+
+![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/28d1670b-4e57-4aed-9aec-8c9067a71a62)
+
+***
+
+### Instances
+
+Create a new instance:
+
+```openstack server create --flavor myflavor --image ubuntu --network mynetwork --key-name mykeypair --min 2 --max 2 myinstance```
+
