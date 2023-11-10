@@ -434,7 +434,7 @@ SSH Config:
 
 ```IP=$(openstack floating ip list | tail -n 2 | head -n 1 | awk '{print $4}')
 
-ssh -i ~/Downloads/mykeypair.pem -o StrictHostKeyChecking=no ubuntu@$IP```
+```ssh -i ~/Downloads/mykeypair.pem -o StrictHostKeyChecking=no ubuntu@$IP```
 
 SSH Connection:
 
