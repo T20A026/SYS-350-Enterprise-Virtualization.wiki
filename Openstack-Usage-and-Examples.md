@@ -420,3 +420,26 @@ Create a new instance:
 
 ![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/f8d3113c-bd96-47bf-836e-3f8b1b8491a8)
 
+To associate a floating Ip with a Client:
+
+```IP=$(openstack floating ip list | tail -n 2 | head -n 1 | awk '{print $4}')```
+
+```openstack server add floating ip myinstance-1 $IP```
+
+Attaching security groups
+
+```chmod 0400 ~/keypai/location/key.pem```
+
+SSH Config:
+
+```IP=$(openstack floating ip list | tail -n 2 | head -n 1 | awk '{print $4}')
+
+ssh -i ~/Downloads/mykeypair.pem -o StrictHostKeyChecking=no ubuntu@$IP```
+
+SSH Connection:
+
+![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/2ce1ad01-d7c3-42db-8afe-7a5907e19d75)
+
+To delete an instance;
+
+```openstack server delete myinstance-2```
