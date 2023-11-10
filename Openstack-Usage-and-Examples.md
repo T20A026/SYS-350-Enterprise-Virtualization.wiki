@@ -184,7 +184,7 @@ To add a new project:
 
 To List projects:
 
-```microstack.openstack project list --domain domain.local
+```microstack.openstack project list --domain domain.local```
 
 **Example:**
 
