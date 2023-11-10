@@ -416,3 +416,7 @@ Create a new instance:
 
 ```openstack server create --flavor myflavor --image ubuntu --network mynetwork --key-name mykeypair --min 2 --max 2 myinstance```
 
+**Example**
+
+![image](https://github.com/T20A026/SYS-350-Enterprise-Virtualization/assets/70958837/f8d3113c-bd96-47bf-836e-3f8b1b8491a8)
+
