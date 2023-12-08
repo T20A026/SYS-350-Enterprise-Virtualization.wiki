@@ -17,7 +17,7 @@ Add-VMDvdDrive -VMName $VMName -Path $ISOPath
 Start-VM -Name $VMName
 ```
 
-These are the commands use din order, to make a linked clone of a VM
+These are the commands used in order, to make a linked clone of a VM
 
 ```powershell
 $LinkedVMName = "LinkedCloneVM"
