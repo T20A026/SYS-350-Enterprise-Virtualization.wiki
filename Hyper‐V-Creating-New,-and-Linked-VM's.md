@@ -26,4 +26,35 @@ New-VHD -Path "C:\Hyper-V\VMs\$LinkedVMName.vhdx" -ParentPath "C:\Hyper-V\VMs\Ba
 New-VM -Name $LinkedVMName -Path "C:\Hyper-V\VMs" -MemoryStartupBytes 4GB -VHDPath "C:\Hyper-V\VMs\$LinkedVMName.vhdx"
 Start-VM -Name $LinkedVMName
 ```
+### Other General Commands:
 
+# Interacting with PowerShell Commands
+
+To stop a virtual machine using PowerShell, you can execute the following command:
+```powershell
+Stop-Service -Name YourVMName
+# OR
+Stop-Process -Name YourVMName
+
+
+Checkpoint-VM -Name YourVMName -SnapshotName snapshot1
+# OR
+Checkpoint-Computer -Name YourVMName -SnapshotName snapshot1
+
+
+Start-Service -Name YourVMName
+# OR
+Start-Process -Name YourVMName
+
+
+# Change the network profile for 'YourVMName' to another network by name
+Set-NetConnectionProfile -InterfaceAlias YourVMName -NetworkCategory "Private"
+
+# OR
+
+# Change the IP address of 'YourVMName' to another network
+Set-NetIPAddress -InterfaceAlias YourVMName -IPAddress NewIPAddress -PrefixLength SubnetMask -DefaultGateway NewGateway
+
+```
+
+Written in part with ChatGPT
